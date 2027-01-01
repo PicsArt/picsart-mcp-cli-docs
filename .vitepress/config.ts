@@ -79,6 +79,7 @@ const sidebar = [
       { text: 'n8n', link: '/guide/integrations/n8n' },
       { text: 'Dify', link: '/guide/integrations/dify' },
       { text: 'Gumloop', link: '/guide/integrations/gumloop' },
+      { text: 'Automatio', link: '/guide/integrations/automatio' },
       { text: 'Copilot Studio', link: '/guide/integrations/copilot-studio' },
       {
         text: 'Not supported yet',
