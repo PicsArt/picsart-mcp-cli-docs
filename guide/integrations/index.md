@@ -31,6 +31,7 @@ These guides cover the exact setup for each agent.
 | n8n | [n8n](/guide/integrations/n8n) | |
 | Dify | [Dify](/guide/integrations/dify) | 1.6.0 or later |
 | Gumloop | [Gumloop](/guide/integrations/gumloop) | |
+| Automatio | [Automatio](/guide/integrations/automatio) | |
 | Copilot Studio | [Copilot Studio](/guide/integrations/copilot-studio) | |
 
 ## Not supported yet

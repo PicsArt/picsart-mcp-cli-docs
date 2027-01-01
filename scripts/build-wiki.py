@@ -110,7 +110,7 @@ EXTRA_GUIDES = {
 }
 # Vendor slug -> wiki page suffix, where simple capitalisation would be wrong.
 INTEGRATION_NAMES = {
-    'anythingllm': 'AnythingLLM', 'chatgpt': 'ChatGPT', 'claude-code': 'Claude-Code',
+    'anythingllm': 'AnythingLLM', 'automatio': 'Automatio', 'chatgpt': 'ChatGPT', 'claude-code': 'Claude-Code',
     'codex': 'Codex', 'copilot-studio': 'Copilot-Studio', 'cursor': 'Cursor',
     'dify': 'Dify', 'gemini-cli': 'Gemini-CLI', 'goose': 'Goose', 'gumloop': 'Gumloop',
     'hermes-agent': 'Hermes-Agent', 'librechat': 'LibreChat', 'lm-studio': 'LM-Studio',
